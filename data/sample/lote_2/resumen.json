@@ -1,0 +1,2311 @@
+{
+  "batch_id": "lote_2",
+  "load_date": "2026-11-24",
+  "filas_clientes": 180,
+  "filas_pedidos": 2995,
+  "pedidos_nuevos": 2500,
+  "cambios_de_estado": [
+    {
+      "pedido_id": "P012127",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009319",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011910",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004257",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002779",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004823",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006663",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009805",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010946",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010179",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007690",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P008691",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009214",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011522",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006314",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006090",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007401",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000953",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009581",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011971",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014293",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009125",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013324",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014255",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010935",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000202",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000684",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007985",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001864",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014675",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000365",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P003294",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005904",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001876",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008386",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P007880",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P005507",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006472",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006543",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007557",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014879",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002045",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011266",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008306",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009596",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012636",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014079",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000458",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001842",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011019",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001858",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006839",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014690",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005551",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P010316",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011217",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008159",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003129",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P000106",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006641",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007037",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P006916",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003946",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004813",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000053",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P008755",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002881",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005452",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000485",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002957",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010731",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004770",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P012625",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003024",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P011189",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014400",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010871",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P014030",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014267",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010604",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014487",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002345",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009525",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014905",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001711",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006873",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011460",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002077",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003415",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008764",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013189",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P003160",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005707",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009993",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001602",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006142",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011647",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011112",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003356",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P011556",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P007749",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003085",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P005721",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013203",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006983",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013456",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006398",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P003221",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004368",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012436",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P002453",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002883",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001646",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002475",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001090",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010333",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P007170",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002509",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005769",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013344",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001951",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007970",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011361",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005231",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011871",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P011590",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014794",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004126",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P012872",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010828",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008843",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001322",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008789",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P003432",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000154",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000189",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003574",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002731",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008864",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009647",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P010166",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006920",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012802",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009883",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000620",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013947",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006950",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P005426",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007989",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011275",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013273",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P006540",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P004187",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005528",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004471",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013523",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013276",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P009083",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006565",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014894",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014651",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006564",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014023",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001410",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P006766",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P002533",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P005813",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004280",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007138",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000868",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002520",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008803",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002313",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P000562",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013108",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011381",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004413",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009733",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000662",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006113",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P012980",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013128",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P001142",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009173",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003533",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P014213",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011263",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004190",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008081",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008596",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P005179",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001987",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011287",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001556",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011408",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012058",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002420",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014018",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P005539",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002706",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001910",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014326",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011414",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005186",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001590",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P004927",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P014206",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003900",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007163",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011184",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008559",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004971",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008608",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002696",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P011237",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007263",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004342",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012618",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P002374",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012796",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010103",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013262",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014224",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010725",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012524",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004684",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P005586",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008045",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004733",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001437",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P011892",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010406",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P004496",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011806",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009262",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000024",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013792",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008767",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002121",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000931",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001171",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003513",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011822",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007643",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006313",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009926",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P007291",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005925",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P007959",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P002980",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006943",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011550",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005850",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009456",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001766",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006604",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003625",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001440",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005306",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004226",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003016",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004254",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001518",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004388",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P014854",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006580",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014817",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014279",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008361",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012805",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005285",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013115",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010480",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P013912",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009056",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009582",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003005",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P003352",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005037",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002740",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007068",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010762",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001740",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006418",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004955",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006631",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007061",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P014858",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006787",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004896",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001683",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000713",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000651",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013693",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010532",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P010423",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007311",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P001591",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002832",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P004570",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003381",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001178",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008645",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014824",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009407",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001516",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008571",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P005952",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010607",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000337",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006746",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P007885",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002986",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011675",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000807",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001768",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P001034",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012611",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001606",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003402",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005318",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010277",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P000714",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012204",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P013333",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005786",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004410",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004334",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005827",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000341",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004167",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008410",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P010915",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007052",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P006709",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001212",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007038",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001790",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012868",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013296",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011765",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005731",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002527",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001029",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013362",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010542",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014989",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000131",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001893",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007936",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013834",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005782",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P008925",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P008494",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P012941",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P004239",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006837",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003882",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006065",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P001804",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009383",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P002848",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P011239",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013450",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001351",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P012967",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007353",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P011595",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006737",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001946",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005907",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P000083",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P012839",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003785",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009579",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009991",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010490",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P001774",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P014334",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P004631",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P013621",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P002223",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P010866",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P006975",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002766",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009492",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P010077",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P010921",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003284",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P003997",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P009128",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P007141",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P002655",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P009423",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P002704",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P000192",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P005755",
+      "antes": "enviado",
+      "despues": "entregado"
+    },
+    {
+      "pedido_id": "P006705",
+      "antes": "pendiente",
+      "despues": "enviado"
+    },
+    {
+      "pedido_id": "P001792",
+      "antes": "entregado",
+      "despues": "devuelto"
+    },
+    {
+      "pedido_id": "P003930",
+      "antes": "enviado",
+      "despues": "entregado"
+    }
+  ],
+  "reenviados_sin_cambios": [
+    "P011932",
+    "P006148",
+    "P006256",
+    "P014695",
+    "P011564",
+    "P006563",
+    "P000068",
+    "P009678",
+    "P008104",
+    "P003250",
+    "P011940",
+    "P014985",
+    "P008461",
+    "P009360",
+    "P013955",
+    "P007361",
+    "P005298",
+    "P001184",
+    "P013861",
+    "P010229",
+    "P013019",
+    "P010278",
+    "P003719",
+    "P005264",
+    "P006790",
+    "P009826",
+    "P009464",
+    "P010034",
+    "P000799",
+    "P000710",
+    "P001482",
+    "P000037",
+    "P010892",
+    "P001459",
+    "P008818",
+    "P010842",
+    "P010292",
+    "P001632",
+    "P014625",
+    "P007261",
+    "P004191",
+    "P009405",
+    "P004568",
+    "P007562",
+    "P006210",
+    "P011865",
+    "P014392",
+    "P004630",
+    "P003876",
+    "P009619"
+  ],
+  "errores_inyectados": [
+    {
+      "pedido_id_original": "P016271",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015189",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015887",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P017496",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P017471",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015901",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015282",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015115",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015252",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P016015",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P015343",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P017105",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P016319",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P016342",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P015383",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P017219",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P017180",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015558",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P017321",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015562",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015425",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015987",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015773",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P016087",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015839",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P017294",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P015255",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P017108",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P017355",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P015243",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P016068",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P015311",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P016354",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P017369",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P016880",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P015299",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P016502",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P017370",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P016060",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P017153",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P015527",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P015384",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P015456",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P017030",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P015015",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P017036",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P015500",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P016708",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P016821",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P016116",
+      "error": "ESTADO_INVALIDO"
+    }
+  ],
+  "copias_duplicadas": [
+    "P007061",
+    "P008764",
+    "P016747",
+    "P015738",
+    "P016015",
+    "P015349",
+    "P015858",
+    "P016616",
+    "P004570",
+    "P015650",
+    "P015965",
+    "P015674",
+    "P015424",
+    "P015174",
+    "P015089",
+    "P015874",
+    "P015528",
+    "P017499",
+    "P006604",
+    "P016428",
+    "P017293",
+    "P016990",
+    "P015398",
+    "P016648",
+    "P015740",
+    "P016844",
+    "P016144",
+    "P015115",
+    "P016329",
+    "P017087",
+    "P016677",
+    "P016032",
+    "P016083",
+    "P017207",
+    "P015753",
+    "P017492",
+    "P016718",
+    "P017464",
+    "P015191",
+    "P017424",
+    "P015613",
+    "P015474",
+    "P016929",
+    "P016596",
+    "P017461"
+  ],
+  "rechazos_esperados": 95
+}

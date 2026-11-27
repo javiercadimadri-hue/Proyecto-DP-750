@@ -1,0 +1,1491 @@
+{
+  "batch_id": "lote_1",
+  "load_date": "2026-11-20",
+  "filas_clientes": 2010,
+  "filas_pedidos": 15120,
+  "errores_inyectados": [
+    {
+      "pedido_id_original": "P011684",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009635",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010327",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005566",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P006560",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P013495",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009674",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009767",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P008195",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P014250",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005400",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005515",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005940",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P014426",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P013680",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010622",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010405",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P000390",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011221",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P012742",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011655",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P004295",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010992",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P004728",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P001958",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005398",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P013213",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010289",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P008800",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011128",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010198",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P001091",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010909",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P002017",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P008140",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P006316",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P010049",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P014729",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009060",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P008615",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005008",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009824",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009145",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P002238",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011761",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005072",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005232",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P001511",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011906",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011558",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011561",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P006294",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009462",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005189",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P000495",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P009188",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P008884",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P005178",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P003510",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P003572",
+      "error": "ID_NULO_CLIENTE"
+    },
+    {
+      "pedido_id_original": "P011451",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P010974",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P000102",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P011909",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P000258",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P002937",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P005009",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P011276",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P002795",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P005119",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P001306",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P003631",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P006904",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P005619",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P013209",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P002810",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P000256",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P004380",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P011628",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P002149",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P005438",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P013320",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P011991",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P008966",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P003170",
+      "error": "ID_NULO_PEDIDO"
+    },
+    {
+      "pedido_id_original": "P000957",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P013112",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P005218",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P006527",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P010022",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P004144",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P005395",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P012684",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P007772",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P013239",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P002370",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P000457",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P004287",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P014489",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P002591",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P013483",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P002011",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P012604",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P010395",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P000679",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P008387",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P010115",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P005826",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P003081",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P009987",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P012739",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P002858",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P012472",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P006139",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P002590",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P009333",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P007878",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P014241",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P010698",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P005480",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P005038",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P004203",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P002566",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P004172",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P011708",
+      "error": "IMPORTE_NEGATIVO"
+    },
+    {
+      "pedido_id_original": "P000023",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P007957",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P012525",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P000293",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P013478",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P003835",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P012655",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P001197",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P002563",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P007256",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P012319",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P007711",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P009896",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P014597",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P003312",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P003321",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P003412",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P006214",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P007023",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P007806",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P001435",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P008435",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P004293",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P013848",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P008874",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P004522",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P001885",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P009766",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P002076",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P012337",
+      "error": "IMPORTE_CERO"
+    },
+    {
+      "pedido_id_original": "P000328",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P001955",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P008664",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P002439",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P001173",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P004945",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P009908",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P012427",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P012771",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P006773",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P003411",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P008813",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P011450",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P013589",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P011066",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P005585",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P008247",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P005995",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P012434",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P010460",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P005727",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P014893",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P011837",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P009585",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P005687",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P005846",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P002720",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P014815",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P007448",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P007693",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P001601",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P013633",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P002771",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P003110",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P001592",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P003485",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P012632",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P011297",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P011272",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P000494",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P011327",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P002127",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P004595",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P005742",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P000367",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P008394",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P003401",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P009965",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P004834",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P013539",
+      "error": "IMPORTE_TEXTO"
+    },
+    {
+      "pedido_id_original": "P006237",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P001492",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005672",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P014692",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005523",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P001549",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005069",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P007657",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P011912",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005738",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P007485",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P007147",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P003723",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P006586",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P011480",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005677",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P010361",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P014924",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005240",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P012730",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P002612",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P011152",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P011278",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P011936",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P013853",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P003812",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P001892",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P009296",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P004833",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P000492",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P001834",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P014748",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P002145",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P004864",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P013255",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P000785",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P003343",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P008556",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P010672",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P013857",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P005804",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P007342",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P003012",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P009867",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P003507",
+      "error": "FECHA_IMPOSIBLE"
+    },
+    {
+      "pedido_id_original": "P004432",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P010524",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P013801",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P007072",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P013533",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P012439",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P010934",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P013662",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P004604",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P002485",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P005388",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P001983",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P005120",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P009651",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P004621",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P013864",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P012256",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P010393",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P000315",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P010419",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P014380",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P001272",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P010711",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P000805",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P006610",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P009011",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P012698",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P010955",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P003913",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P006624",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P004497",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P001369",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P012643",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P006571",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P004966",
+      "error": "FECHA_FUTURA"
+    },
+    {
+      "pedido_id_original": "P009430",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P002974",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P007685",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P011567",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P008212",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P008655",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P007449",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P007840",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P009219",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P007577",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P000858",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P013544",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P005299",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P008401",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P000313",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P002534",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P006721",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P000149",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P004403",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P011964",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P005659",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P005728",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P002944",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P008239",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P000734",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P003763",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P005114",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P012206",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P010627",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P009640",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P001833",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P009679",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P006718",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P003322",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P013500",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P012476",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P000533",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P001202",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P004957",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P009796",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P004439",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P013672",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P005560",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P004788",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P009178",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P007801",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P000289",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P013143",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P014385",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P014066",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P004694",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P012833",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P002335",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P009468",
+      "error": "ESTADO_INVALIDO"
+    },
+    {
+      "pedido_id_original": "P005017",
+      "error": "ESTADO_INVALIDO"
+    }
+  ],
+  "copias_duplicadas": [
+    "P004923",
+    "P003496",
+    "P001501",
+    "P001726",
+    "P004897",
+    "P011533",
+    "P004858",
+    "P013786",
+    "P003122",
+    "P003855",
+    "P007581",
+    "P002141",
+    "P002860",
+    "P008472",
+    "P007409",
+    "P009051",
+    "P004407",
+    "P010854",
+    "P009706",
+    "P003075",
+    "P012429",
+    "P010258",
+    "P000054",
+    "P004564",
+    "P014522",
+    "P014454",
+    "P006784",
+    "P008494",
+    "P002384",
+    "P002255",
+    "P005579",
+    "P006378",
+    "P011769",
+    "P007171",
+    "P009249",
+    "P010544",
+    "P005729",
+    "P003163",
+    "P010564",
+    "P013633",
+    "P010507",
+    "P009113",
+    "P001588",
+    "P011984",
+    "P001877",
+    "P008477",
+    "P008294",
+    "P008343",
+    "P013766",
+    "P004462",
+    "P011746",
+    "P010986",
+    "P002156",
+    "P001484",
+    "P012874",
+    "P011065",
+    "P002524",
+    "P001088",
+    "P010024",
+    "P010046",
+    "P012680",
+    "P005219",
+    "P009024",
+    "P000696",
+    "P005777",
+    "P000704",
+    "P006618",
+    "P003843",
+    "P013468",
+    "P001019",
+    "P008578",
+    "P004751",
+    "P004039",
+    "P007282",
+    "P004894",
+    "P008025",
+    "P004544",
+    "P002343",
+    "P008222",
+    "P014110",
+    "P009920",
+    "P006894",
+    "P003409",
+    "P001069",
+    "P001633",
+    "P013704",
+    "P006169",
+    "P001111",
+    "P007010",
+    "P000689",
+    "P013936",
+    "P000753",
+    "P011298",
+    "P001918",
+    "P006041",
+    "P011102",
+    "P014861",
+    "P012363",
+    "P003702",
+    "P001607",
+    "P006726",
+    "P012058",
+    "P010232",
+    "P003278",
+    "P001833",
+    "P003660",
+    "P013956",
+    "P014612",
+    "P001925",
+    "P011626",
+    "P002769",
+    "P004643",
+    "P007334",
+    "P014291",
+    "P005665",
+    "P008002",
+    "P010430",
+    "P012992",
+    "P002369",
+    "P009884"
+  ],
+  "rechazos_esperados": 460
+}
