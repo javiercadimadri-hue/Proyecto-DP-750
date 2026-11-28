@@ -1,0 +1,33 @@
+# Databricks Asset Bundle de RunCycle Store (proyecto DP-750).
+#
+# Despliega en el workspace:
+#   * El código del repositorio (notebooks/ y src/).
+#   * El job `runcycle_generar_datos`: escribe lote_1 y lote_2 en el volumen.
+#   * El Lakeflow Job `runcycle_pipeline`: bronze -> silver -> gold -> verificación.
+#
+# No hay host, tokens ni rutas de usuario aquí: la CLI toma el workspace y las
+# credenciales de tu perfil local (`databricks auth login`), que queda fuera de Git.
+#
+# Uso:
+#   databricks bundle validate
+#   databricks bundle deploy -t dev
+#   databricks bundle run -t dev runcycle_generar_datos
+#   databricks bundle run -t dev runcycle_pipeline --params batch_id=lote_1,load_date=2026-11-20
+
+bundle:
+  name: runcycle_dp750
+
+variables:
+  catalogo:
+    description: Catálogo de Unity Catalog del proyecto (créalo antes con sql/01_catalogo_y_tablas.sql).
+    default: runcycle_dp750
+
+include:
+  - jobs/*.yml
+
+targets:
+  dev:
+    # Modo desarrollo: prefija los recursos con [dev <usuario>] y deja los
+    # disparadores en pausa, para no chocar con otros usuarios del workspace.
+    mode: development
+    default: true

@@ -1,0 +1,90 @@
+# Jobs del proyecto. Las rutas de los notebooks son relativas a este fichero.
+#
+# Sin bloque de clúster: las tareas de notebook se ejecutan en cómputo
+# serverless, que es el único disponible en Databricks Free Edition y no
+# necesita dimensionar ni apagar clústeres.
+
+resources:
+  jobs:
+
+    # -------------------------------------------------------------------------
+    # Lakeflow Job principal: un lote de punta a punta.
+    # -------------------------------------------------------------------------
+    runcycle_pipeline:
+      name: runcycle_pipeline
+      description: "RunCycle Store: ingesta de un lote a bronze, reglas de calidad y MERGE INTO a silver (rechazos a cuarentena), agregados de gold y verificación final."
+
+      # Parámetros del job. Llegan a cada notebook como widgets con el mismo nombre.
+      # Se cambian al lanzar el job: --params batch_id=lote_2,load_date=2026-11-24
+      parameters:
+        - name: catalogo
+          default: ${var.catalogo}
+        - name: batch_id
+          default: lote_1
+        - name: load_date
+          default: "2026-11-20"
+
+      # Un solo lote a la vez: dos cargas en paralelo podrían pisarse en el MERGE.
+      # Con la cola activa, una segunda carga espera en vez de descartarse.
+      max_concurrent_runs: 1
+      queue:
+        enabled: true
+
+      tasks:
+        - task_key: ingesta_bronze
+          notebook_task:
+            notebook_path: ../notebooks/01_ingesta.py
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          retry_on_timeout: false
+          timeout_seconds: 1800
+
+        - task_key: calidad_y_merge_silver
+          depends_on:
+            - task_key: ingesta_bronze
+          notebook_task:
+            notebook_path: ../notebooks/02_limpieza.py
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          retry_on_timeout: false
+          timeout_seconds: 1800
+
+        - task_key: agregados_gold
+          depends_on:
+            - task_key: calidad_y_merge_silver
+          notebook_task:
+            notebook_path: ../notebooks/03_transformacion.py
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          retry_on_timeout: false
+          timeout_seconds: 1800
+
+        - task_key: verificacion
+          depends_on:
+            - task_key: agregados_gold
+          notebook_task:
+            notebook_path: ../notebooks/04_validacion.py
+          # Sin reintentos: si la verificación falla, reintentar no cambia el resultado.
+          max_retries: 0
+          timeout_seconds: 900
+
+    # -------------------------------------------------------------------------
+    # Job auxiliar: genera los ficheros de lote_1 y lote_2 en el volumen.
+    # Se lanza una vez antes del pipeline.
+    # -------------------------------------------------------------------------
+    runcycle_generar_datos:
+      name: runcycle_generar_datos
+      description: Genera los CSV sintéticos de RunCycle Store (lote_1 y lote_2) en el volumen bronze.landing.
+      parameters:
+        - name: catalogo
+          default: ${var.catalogo}
+        - name: semilla
+          default: "750"
+      tasks:
+        - task_key: generar_datos
+          notebook_task:
+            notebook_path: ../notebooks/00_generar_datos.py
+          max_retries: 1
+          min_retry_interval_millis: 30000
+      queue:
+        enabled: true

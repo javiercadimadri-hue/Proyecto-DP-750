@@ -1,0 +1,52 @@
+resources:
+  jobs:
+    runcycle_pipeline:
+      name: runcycle_pipeline
+      description: "RunCycle Store: ingesta de un lote a bronze, reglas de calidad y MERGE INTO a silver (rechazos a cuarentena), agregados de gold y verificación final."
+      max_concurrent_runs: 1
+      parameters:
+        - name: catalogo
+          default: runcycle_dp750
+        - name: batch_id
+          default: lote_1
+        - name: load_date
+          default: "2026-11-20"
+      tasks:
+        - task_key: ingesta_bronze
+          notebook_task:
+            notebook_path: /Workspace/Users/<tu_usuario>/RunCycle-DP750/notebooks/01_ingesta
+            source: WORKSPACE
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          retry_on_timeout: false
+          timeout_seconds: 1800
+        - task_key: calidad_y_merge_silver
+          depends_on:
+            - task_key: ingesta_bronze
+          notebook_task:
+            notebook_path: /Workspace/Users/<tu_usuario>/RunCycle-DP750/notebooks/02_limpieza
+            source: WORKSPACE
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          retry_on_timeout: false
+          timeout_seconds: 1800
+        - task_key: agregados_gold
+          depends_on:
+            - task_key: calidad_y_merge_silver
+          notebook_task:
+            notebook_path: /Workspace/Users/<tu_usuario>/RunCycle-DP750/notebooks/03_transformacion
+            source: WORKSPACE
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          retry_on_timeout: false
+          timeout_seconds: 1800
+        - task_key: verificacion
+          depends_on:
+            - task_key: agregados_gold
+          notebook_task:
+            notebook_path: /Workspace/Users/<tu_usuario>/RunCycle-DP750/notebooks/04_validacion
+            source: WORKSPACE
+          max_retries: 0
+          timeout_seconds: 900
+      queue:
+        enabled: true

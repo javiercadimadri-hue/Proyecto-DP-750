@@ -1,0 +1,19 @@
+resources:
+  jobs:
+    runcycle_generar_datos:
+      name: runcycle_generar_datos
+      description: Genera los CSV sintéticos de RunCycle Store (lote_1 y lote_2) en el volumen bronze.landing.
+      parameters:
+        - name: catalogo
+          default: runcycle_dp750
+        - name: semilla
+          default: "750"
+      tasks:
+        - task_key: generar_datos
+          notebook_task:
+            notebook_path: /Workspace/Users/<tu_usuario>/RunCycle-DP750/notebooks/00_generar_datos
+            source: WORKSPACE
+          max_retries: 1
+          min_retry_interval_millis: 30000
+      queue:
+        enabled: true
