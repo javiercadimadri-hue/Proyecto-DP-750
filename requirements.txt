@@ -1,0 +1,4 @@
+# Dependencias para ejecutar las pruebas en local (no hacen falta en Databricks).
+# Requiere Java 17 o superior instalado para pyspark.
+pyspark==3.5.3
+pytest==8.3.3
